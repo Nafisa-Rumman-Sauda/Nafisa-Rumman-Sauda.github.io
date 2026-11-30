@@ -216,15 +216,6 @@ window.PORTFOLIO_DATA = {
       "source": "Academic CV 2026 / Europass CV"
     },
     {
-      "id": "activity-abca",
-      "title": "Association of Bangladesh–China Alumni",
-      "meta": "China–Bangladesh · Since 2021",
-      "description": "Helped organise cultural exchanges and community service, including fundraising for underprivileged communities. Supported Bangladeshi students returning to China after pandemic travel restrictions through work with the Association and Bangladesh’s Ministry of Foreign Affairs.",
-      "category": "Volunteering Activities",
-      "featured": false,
-      "source": "Academic CV 2026 / Europass CV"
-    },
-    {
       "id": "activity-animal-welfare",
       "title": "Obhoyaronno · Animal welfare volunteer",
       "meta": "Bangladesh · 2019–2021",
@@ -939,7 +930,7 @@ window.PORTFOLIO_DATA = {
       "sourcePage": 6
     }
   ],
-  "version": "2026-12-01-course-project-repositories",
+  "version": "2026-12-01-academic-portfolio-website",
   "media": [
     {
       "title": "In conversation with Youth Shanghai News",
@@ -957,7 +948,8 @@ window.PORTFOLIO_DATA = {
     "mun-photos-20261130",
     "certificate-event-20261130",
     "professional-academic-copy-20261130",
-    "course-project-repositories-20261201"
+    "course-project-repositories-20261201",
+    "remove-abca-mofa-activity-20261201"
   ],
   "videos": [
     {
@@ -1232,6 +1224,14 @@ window.PORTFOLIO_DATA = {
           "link": "https://github.com/Nafisa-Rumman-Sauda/ev-charging-feeder-simulation",
           "linkLabel": "Code reconstruction ↗"
         }
+      ]
+    }
+  ],
+  "activityUpdates": [
+    {
+      "key": "remove-abca-mofa-activity-20261201",
+      "removeIds": [
+        "activity-abca"
       ]
     }
   ]

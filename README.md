@@ -1,5 +1,7 @@
-# Nafisa Rumman Sauda
+# Academic Portfolio Website
 
-Academic portfolio: https://nafisa-rumman-sauda.github.io/
+Nafisa Rumman Sauda
 
-To edit, open `editor.html`. Preview your changes, export the website, then upload the exported files to this repository. Edits stay in your browser until you publish them.
+Website: https://nafisa-rumman-sauda.github.io/academic-portfolio-website/
+
+Edit: `editor.html`
