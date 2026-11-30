@@ -65,6 +65,13 @@ window.mergePortfolioDraft = (published, saved) => {
   }
  }
  draft.profileUpdates=structuredClone(published.profileUpdates||[]);
+ for(const update of published.projectLinksUpdates||[]){
+  if(!applied.has(update.key)){
+   for(const change of update.projects){const project=draft.projects.find(item=>item.id===change.id);if(project){if(project.link===change.previousLink)project.link=change.link;if(!project.linkLabel)project.linkLabel=change.linkLabel}}
+   applied.add(update.key);
+  }
+ }
+ draft.projectLinksUpdates=structuredClone(published.projectLinksUpdates||[]);
  draft.profile.portrait??=published.profile.portrait||'assets/nafisa-portrait.webp';
  draft.profile.portrait=resolveAsset(draft.profile.portrait);
  draft.appliedUpdates=[...applied];draft.version=published.version;

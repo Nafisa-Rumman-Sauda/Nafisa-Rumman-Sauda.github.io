@@ -42,32 +42,36 @@ window.PORTFOLIO_DATA = {
       "type": "DHU · Intelligent System and Control · 2025",
       "title": "YOLOv8 Efficiency Benchmark on VisDrone",
       "description": "Compared YOLOv8n, s and m under matched training settings, using class-wise AP, precision–recall curves, inference speed and error analysis.",
-      "link": "",
-      "source": "Academic CV 2026 / Europass CV"
+      "link": "https://github.com/Nafisa-Rumman-Sauda/yolov8-visdrone-benchmark-reproduction",
+      "source": "Academic CV 2026 / Europass CV",
+      "linkLabel": "Code reconstruction ↗"
     },
     {
       "id": "project-iot-authentication",
       "type": "DHU · IoT course project · 2025",
       "title": "IoT Message Authentication Performance",
       "description": "Compared authentication schemes through goodput, verification delay and security trade-offs in resource-constrained IoT networks.",
-      "link": "",
-      "source": "Academic CV 2026 / Europass CV"
+      "link": "https://github.com/Nafisa-Rumman-Sauda/iot-message-authentication-study",
+      "source": "Academic CV 2026 / Europass CV",
+      "linkLabel": "Code reconstruction ↗"
     },
     {
       "id": "project-mac-aggregation",
       "type": "DHU · Network Information Security · 2025",
       "title": "Leakage-Resilient MAC Aggregation",
       "description": "Designed and evaluated an IoT architecture combining tag aggregation with leakage-resilient message authentication over lossy links.",
-      "link": "",
-      "source": "Academic CV 2026 / Europass CV"
+      "link": "https://github.com/Nafisa-Rumman-Sauda/loss-tolerant-mac-aggregation-study",
+      "source": "Academic CV 2026 / Europass CV",
+      "linkLabel": "Code reconstruction ↗"
     },
     {
       "id": "project-ev-charging",
       "type": "DHU · Electrical Network Analysis · 2025",
       "title": "EV Charging, Power Quality and Transformer Ageing",
       "description": "Simulated constant-current and constant-power charging on an IEEE 33-bus network and assessed PV inverter harmonic mitigation.",
-      "link": "",
-      "source": "Academic CV 2026 / Europass CV"
+      "link": "https://github.com/Nafisa-Rumman-Sauda/ev-charging-feeder-simulation",
+      "source": "Academic CV 2026 / Europass CV",
+      "linkLabel": "Code reconstruction ↗"
     },
     {
       "id": "project-raspberry-pi",
@@ -935,7 +939,7 @@ window.PORTFOLIO_DATA = {
       "sourcePage": 6
     }
   ],
-  "version": "2026-11-30-professional-academic-copy",
+  "version": "2026-12-01-course-project-repositories",
   "media": [
     {
       "title": "In conversation with Youth Shanghai News",
@@ -952,7 +956,8 @@ window.PORTFOLIO_DATA = {
     "seven-sections-2026",
     "mun-photos-20261130",
     "certificate-event-20261130",
-    "professional-academic-copy-20261130"
+    "professional-academic-copy-20261130",
+    "course-project-repositories-20261201"
   ],
   "videos": [
     {
@@ -1197,6 +1202,37 @@ window.PORTFOLIO_DATA = {
         "tagline": "Master’s Researcher | Computer Vision, 3D Vision and UAV Perception",
         "about": "I am pursuing a master’s degree in Information and Communication Engineering at Donghua University. My research focuses on small-object detection in UAV imagery and 3D point-cloud denoising, with an emphasis on robust and computationally efficient perception."
       }
+    }
+  ],
+  "projectLinksUpdates": [
+    {
+      "key": "course-project-repositories-20261201",
+      "projects": [
+        {
+          "id": "project-yolov8",
+          "previousLink": "",
+          "link": "https://github.com/Nafisa-Rumman-Sauda/yolov8-visdrone-benchmark-reproduction",
+          "linkLabel": "Code reconstruction ↗"
+        },
+        {
+          "id": "project-iot-authentication",
+          "previousLink": "",
+          "link": "https://github.com/Nafisa-Rumman-Sauda/iot-message-authentication-study",
+          "linkLabel": "Code reconstruction ↗"
+        },
+        {
+          "id": "project-mac-aggregation",
+          "previousLink": "",
+          "link": "https://github.com/Nafisa-Rumman-Sauda/loss-tolerant-mac-aggregation-study",
+          "linkLabel": "Code reconstruction ↗"
+        },
+        {
+          "id": "project-ev-charging",
+          "previousLink": "",
+          "link": "https://github.com/Nafisa-Rumman-Sauda/ev-charging-feeder-simulation",
+          "linkLabel": "Code reconstruction ↗"
+        }
+      ]
     }
   ]
 };
