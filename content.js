@@ -1,7 +1,7 @@
 window.PORTFOLIO_DATA = {
   "profile": {
     "name": "Nafisa Rumman Sauda",
-    "tagline": "Master’s Researcher | Computer Vision, 3D Vision and UAV Perception",
+    "tagline": "AI Researcher | Computer Vision, 3D Vision and UAV Perception",
     "about": "I am pursuing a master’s degree in Information and Communication Engineering at Donghua University. My research focuses on small-object detection in UAV imagery and 3D point-cloud denoising, with an emphasis on robust and computationally efficient perception.",
     "email": "nafisarumman34@gmail.com",
     "github": "https://github.com/Nafisa-Rumman-Sauda",
@@ -930,7 +930,7 @@ window.PORTFOLIO_DATA = {
       "sourcePage": 6
     }
   ],
-  "version": "2026-12-01-academic-portfolio-website",
+  "version": "2026-12-01-ai-researcher-headline",
   "media": [
     {
       "title": "In conversation with Youth Shanghai News",
@@ -949,7 +949,8 @@ window.PORTFOLIO_DATA = {
     "certificate-event-20261130",
     "professional-academic-copy-20261130",
     "course-project-repositories-20261201",
-    "remove-abca-mofa-activity-20261201"
+    "remove-abca-mofa-activity-20261201",
+    "ai-researcher-headline-20261201"
   ],
   "videos": [
     {
@@ -1193,6 +1194,15 @@ window.PORTFOLIO_DATA = {
       "next": {
         "tagline": "Master’s Researcher | Computer Vision, 3D Vision and UAV Perception",
         "about": "I am pursuing a master’s degree in Information and Communication Engineering at Donghua University. My research focuses on small-object detection in UAV imagery and 3D point-cloud denoising, with an emphasis on robust and computationally efficient perception."
+      }
+    },
+    {
+      "key": "ai-researcher-headline-20261201",
+      "previous": {
+        "tagline": "Master’s Researcher | Computer Vision, 3D Vision and UAV Perception"
+      },
+      "next": {
+        "tagline": "AI Researcher | Computer Vision, 3D Vision and UAV Perception"
       }
     }
   ],
