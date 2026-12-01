@@ -286,6 +286,41 @@ window.PORTFOLIO_DATA = {
   ],
   "gallery": [
     {
+      "id": "eff991b9-0c5b-4909-9237-be43c3d6c414",
+      "image": "assets/community-activities/photos/photo-eff991b9-0c5b-4909-9237-be43c3d6c414.webp",
+      "title": "Certificate  of Special Honor for participating in 11th Cultural festival",
+      "category": "Community Activities",
+      "description": ""
+    },
+    {
+      "id": "8af06aa6-a80d-4afb-9bb1-e0eba2874351",
+      "image": "assets/community-activities/photos/photo-8af06aa6-a80d-4afb-9bb1-e0eba2874351.webp",
+      "title": "Woking in a School in SHanghai as an ESL teacher",
+      "category": "Community Activities",
+      "description": ""
+    },
+    {
+      "id": "2e8998cd-d564-4b11-bb16-a83347a8fa32",
+      "image": "assets/community-activities/photos/photo-2e8998cd-d564-4b11-bb16-a83347a8fa32.webp",
+      "title": "Drama Camp Beijing 2024",
+      "category": "Community Activities",
+      "description": ""
+    },
+    {
+      "id": "c0855e2f-ad08-4af0-a87f-0b5c18c8b6dc",
+      "image": "assets/community-activities/photos/photo-c0855e2f-ad08-4af0-a87f-0b5c18c8b6dc.webp",
+      "title": "Beloved Colleagues from Drama Camp Beijing 2024",
+      "category": "Community Activities",
+      "description": ""
+    },
+    {
+      "id": "0e82a707-5df9-428b-b4e6-f170cb30d644",
+      "image": "assets/teaching-kids-esl/photos/photo-0e82a707-5df9-428b-b4e6-f170cb30d644.webp",
+      "title": "Serving as an ESL teacher in a Drama Camp 2024",
+      "category": "Teaching Kids as ESL Teacher",
+      "description": ""
+    },
+    {
       "id": "certificate-shikhte-moja-2025",
       "image": "assets/awards-and-achievements/certificates/shikhte-moja-third-prize-2025.webp",
       "title": "Shikhte Moja · Third Prize certificate",
@@ -296,7 +331,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "event-innovation-presentation-2025",
       "image": "assets/events/photos/innovation-presentation-2025.webp",
-      "title": "Innovation and entrepreneurship presentation",
+      "title": "Baoshan Youth Competition",
       "category": "Events",
       "description": "Presenting at an innovation and entrepreneurship event in 2025.",
       "fit": "contain"
@@ -304,7 +339,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "mun-157",
       "image": "assets/debates-and-muns/photos/mun-157-enhanced.webp",
-      "title": "Model UN delegates · Representing Tunisia",
+      "title": "CoU MUN 2018 · Representing Tunisia",
       "category": "Debates and MUNs",
       "description": "With fellow Model UN delegates, holding country placards between committee sessions.",
       "fit": "contain"
@@ -312,126 +347,83 @@ window.PORTFOLIO_DATA = {
     {
       "id": "mun-158",
       "image": "assets/debates-and-muns/photos/mun-158-enhanced.webp",
-      "title": "Debate preparation with teammates",
+      "title": "EDU Intra debate COmpetition FInal 2021",
       "category": "Debates and MUNs",
-      "description": "Preparing arguments and reviewing notes with fellow debate participants.",
+      "description": "",
       "fit": "contain"
     },
     {
       "id": "mun-159",
       "image": "assets/debates-and-muns/photos/mun-159-enhanced.webp",
-      "title": "Model UN · Committee group photograph",
+      "title": "CoUMUN 2018",
       "category": "Debates and MUNs",
-      "description": "A group photograph with fellow delegates at a Model United Nations conference.",
+      "description": "",
       "fit": "contain"
     },
     {
       "id": "mun-161",
       "image": "assets/debates-and-muns/photos/mun-161-enhanced.webp",
-      "title": "Classroom debate and discussion",
+      "title": "Bangladesh Women Association School Classroom debate and discussion",
       "category": "Debates and MUNs",
-      "description": "A classroom debate session, with participants presenting and discussing their arguments.",
+      "description": "Serving as a Judge",
       "fit": "contain"
     },
     {
       "id": "mun-163",
       "image": "assets/debates-and-muns/photos/mun-163-enhanced.webp",
-      "title": "Model UN · Food and agriculture committee",
+      "title": "CVASUMUN · FAO committee",
       "category": "Debates and MUNs",
-      "description": "With fellow delegates at a Model UN committee focused on food and agriculture.",
+      "description": "",
       "fit": "contain"
     },
     {
       "id": "mun-164",
       "image": "assets/debates-and-muns/photos/mun-164-enhanced.webp",
-      "title": "Working through a committee session",
+      "title": "CVASUMUN 2019",
       "category": "Debates and MUNs",
-      "description": "Research, note-taking and discussion with fellow Model UN delegates.",
+      "description": "",
       "fit": "contain"
     },
     {
       "id": "mun-165",
       "image": "assets/debates-and-muns/photos/mun-165-enhanced.webp",
-      "title": "Model UN · Human Rights Council committee",
+      "title": "NSUIMUN 2019 · UNHRC committee",
       "category": "Debates and MUNs",
-      "description": "With fellow delegates at a Model UN Human Rights Council committee.",
+      "description": "",
       "fit": "contain"
-    },
-    {
-      "id": "mun-167",
-      "image": "assets/debates-and-muns/photos/mun-167-enhanced.webp",
-      "title": "Between committee sessions",
-      "category": "Debates and MUNs",
-      "description": "Sharing a moment with fellow Model UN participants and their country placards.",
-      "fit": "contain"
-    },
-    {
-      "id": "new-activity-40",
-      "image": "assets/events/photos/new-activity-40.webp",
-      "title": "Cultural gathering, October 2026",
-      "category": "Events",
-      "description": "With fellow participants at a community cultural event on 31 October 2026."
     },
     {
       "id": "new-activity-41",
       "image": "assets/events/photos/new-activity-41.webp",
-      "title": "Bangladeshi culture on stage",
+      "title": "Representing Bangladesh proudly",
       "category": "Events",
       "description": "Sharing Bangladeshi dance and culture through a stage performance."
     },
     {
-      "id": "new-activity-42",
-      "image": "assets/events/photos/new-activity-42.webp",
-      "title": "Connecting through culture",
-      "category": "Events",
-      "description": "A shared moment with fellow participants at the cultural gathering."
-    },
-    {
       "id": "new-activity-43",
       "image": "assets/events/photos/new-activity-43.webp",
-      "title": "A dance in conversation",
+      "title": "A dance performance at Chedun Town Gala ",
       "category": "Events",
       "description": "Performing together on a community stage."
     },
     {
       "id": "new-activity-44",
       "image": "assets/events/photos/new-activity-44.webp",
-      "title": "Movement, music and tradition",
+      "title": "A dance performance at Chedun Town Gala ",
       "category": "Events",
       "description": "A moment from a Bangladeshi cultural dance performance."
     },
     {
       "id": "new-activity-45",
       "image": "assets/events/photos/new-activity-45.webp",
-      "title": "Behind the performances",
+      "title": "Cultural Exchange ",
       "category": "Events",
       "description": "Celebrating with participants in cultural dress."
     },
     {
-      "id": "new-activity-46",
-      "image": "assets/events/photos/new-activity-46.webp",
-      "title": "An afternoon of cultural exchange",
-      "category": "Events",
-      "description": "With fellow participants outdoors at the event venue."
-    },
-    {
-      "id": "new-activity-47",
-      "image": "assets/events/photos/new-activity-47.webp",
-      "title": "A shared day out",
-      "category": "Events",
-      "description": "A group photograph at an outdoor exhibition display."
-    },
-    {
-      "id": "new-activity-38",
-      "image": "assets/worldskills-shanghai/photos/new-activity-38.webp",
-      "title": "A voice for international student volunteers",
-      "category": "WorldSkills Shanghai",
-      "description": "Speaking as an international student volunteer representative at Donghua University’s WorldSkills Shanghai 2026 event."
-    },
-    {
       "id": "new-activity-06",
       "image": "assets/events/photos/new-activity-06.webp",
-      "title": "A dance from Bangladesh",
+      "title": "Reprenting Bangladesh",
       "category": "Events",
       "description": "A performance at Donghua University’s 11th International Cultural Festival."
     },
@@ -445,7 +437,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "new-activity-15",
       "image": "assets/worldskills-shanghai/photos/new-activity-15.webp",
-      "title": "Youth Daily feature on volunteering",
+      "title": "Youth Daily Newspaper feature on volunteering Journey as an International Student",
       "category": "WorldSkills Shanghai",
       "description": "A Youth Daily feature dated 19 September 2026 on international volunteering, cultural exchange and preparations for WorldSkills Shanghai 2026.",
       "fit": "contain"
@@ -481,28 +473,28 @@ window.PORTFOLIO_DATA = {
     {
       "id": "new-activity-35",
       "image": "assets/awards-and-achievements/photos/new-activity-35.webp",
-      "title": "Volunteer recognition at Donghua",
+      "title": "Best Volunteer Award for World Skills Shanghai ",
       "category": "Awards and Achievements (including Certificates)",
       "description": "At Donghua University’s recognition ceremony for WorldSkills Shanghai 2026 volunteers."
     },
     {
       "id": "new-activity-30",
       "image": "assets/events/photos/new-activity-30.webp",
-      "title": "Cultural exchange with young learners",
+      "title": "Cultural exchange program with young learners",
       "category": "Events",
       "description": "A group photograph from a cultural education and exchange activity."
     },
     {
       "id": "new-activity-37",
       "image": "assets/worldskills-shanghai/photos/new-activity-37.webp",
-      "title": "Speaking about the volunteer experience",
-      "category": "WorldSkills Shanghai",
-      "description": "Speaking at a Donghua University event reflecting on volunteer service."
+      "title": "A Speech at CIIE opening Ceremony, shanring my experiences and Journey",
+      "category": "Volunteering Activities",
+      "description": "Speaking as an international student volunteer representative"
     },
     {
       "id": "new-activity-33",
       "image": "assets/events/photos/new-activity-33.webp",
-      "title": "Many countries, one stage",
+      "title": "Waving Bangladeshi flag Proudly",
       "category": "Events",
       "description": "An international gathering at Donghua University’s 11th International Cultural Festival."
     },
@@ -521,13 +513,6 @@ window.PORTFOLIO_DATA = {
       "description": "Sharing Bangladeshi culture at Donghua University’s 11th International Cultural Festival."
     },
     {
-      "id": "new-activity-07",
-      "image": "assets/events/photos/new-activity-07.webp",
-      "title": "Performing together at Donghua",
-      "category": "Events",
-      "description": "Dance and cultural exchange at Donghua University’s international festival."
-    },
-    {
       "id": "new-activity-08",
       "image": "assets/worldskills-shanghai/photos/new-activity-08.webp",
       "title": "With the Bangladesh delegation",
@@ -537,16 +522,16 @@ window.PORTFOLIO_DATA = {
     {
       "id": "new-activity-10",
       "image": "assets/worldskills-shanghai/photos/new-activity-10.webp",
-      "title": "An international gathering",
+      "title": "With The World Skills Representitives ",
       "category": "WorldSkills Shanghai",
-      "description": "Connecting with participants at WorldSkills Shanghai 2026."
+      "description": ""
     },
     {
       "id": "new-activity-11",
       "image": "assets/worldskills-shanghai/photos/new-activity-11.webp",
-      "title": "WorldSkills, across borders",
+      "title": "WorldSkills, Closing Ceremony",
       "category": "WorldSkills Shanghai",
-      "description": "A moment with fellow participants at WorldSkills Shanghai 2026."
+      "description": "With the Delegates at WorldSkills Shanghai 2026."
     },
     {
       "id": "new-activity-12",
@@ -558,9 +543,9 @@ window.PORTFOLIO_DATA = {
     {
       "id": "new-activity-13",
       "image": "assets/worldskills-shanghai/photos/new-activity-13.webp",
-      "title": "A volunteer journey in photographs",
+      "title": "Donghua University’s WorldSkills Shanghai 2026 volunteers.",
       "category": "WorldSkills Shanghai",
-      "description": "A collection of moments with Donghua University’s WorldSkills Shanghai 2026 volunteers.",
+      "description": "",
       "fit": "contain"
     },
     {
@@ -601,30 +586,23 @@ window.PORTFOLIO_DATA = {
     {
       "id": "new-activity-22",
       "image": "assets/events/photos/new-activity-22.webp",
-      "title": "Practising a performance",
+      "title": "A speech on My journey in Shanghai",
       "category": "Events",
-      "description": "Preparing and rehearsing a stage presentation."
-    },
-    {
-      "id": "new-activity-23",
-      "image": "assets/events/photos/new-activity-23.webp",
-      "title": "Rehearsal, in progress",
-      "category": "Events",
-      "description": "Working together on a stage performance."
+      "description": "In the World Skills Competition, I proudly shared my journey in China through a speech and drama"
     },
     {
       "id": "new-activity-25",
       "image": "assets/community-activities/photos/new-activity-25.webp",
-      "title": "A community day in Shanghai",
+      "title": "Team Donghua University won at the activity",
       "category": "Community Activities",
-      "description": "Sharing a moment with fellow participants at a community event."
+      "description": ""
     },
     {
       "id": "new-activity-26",
       "image": "assets/community-activities/photos/new-activity-26.webp",
-      "title": "Exploring the neighbourhood together",
+      "title": "Exploring the neighbourhood together with the Humanoid AI rbots",
       "category": "Community Activities",
-      "description": "Taking part in an international community activity in Shanghai."
+      "description": ""
     },
     {
       "id": "new-activity-27",
@@ -636,21 +614,14 @@ window.PORTFOLIO_DATA = {
     {
       "id": "new-activity-28",
       "image": "assets/community-activities/photos/new-activity-28.webp",
-      "title": "A gathering across cultures",
+      "title": "Cultural Exchange program",
       "category": "Community Activities",
       "description": "International participants coming together at a community cultural event."
     },
     {
-      "id": "new-activity-29",
-      "image": "assets/community-activities/photos/new-activity-29.webp",
-      "title": "Culture and community",
-      "category": "Community Activities",
-      "description": "A group photograph at a cross-cultural community gathering."
-    },
-    {
       "id": "new-activity-31",
       "image": "assets/community-activities/photos/new-activity-31.webp",
-      "title": "Learning through a museum visit",
+      "title": "Serving at 2nd National memorial hall of CPC",
       "category": "Community Activities",
       "description": "With fellow participants during a cultural and historical visit in Shanghai."
     },
@@ -658,14 +629,7 @@ window.PORTFOLIO_DATA = {
       "id": "new-activity-34",
       "image": "assets/worldskills-shanghai/photos/new-activity-34.webp",
       "title": "Celebrating volunteer service",
-      "category": "WorldSkills Shanghai",
-      "description": "A group photograph at Donghua University’s volunteer-service recognition event."
-    },
-    {
-      "id": "new-activity-36",
-      "image": "assets/worldskills-shanghai/photos/new-activity-36.webp",
-      "title": "A shared commitment to service",
-      "category": "WorldSkills Shanghai",
+      "category": "Volunteering Activities",
       "description": "With fellow participants at Donghua University’s volunteer-service recognition event."
     },
     {
@@ -686,7 +650,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "photo-13",
       "image": "assets/debates-and-muns/photos/achievement-03-02.webp",
-      "title": "Speaking as a delegate",
+      "title": "BUGMUN, 2020",
       "category": "Debates and MUNs",
       "description": "Developing ideas through research, public speaking and discussion.",
       "sourcePage": 3
@@ -702,15 +666,15 @@ window.PORTFOLIO_DATA = {
     {
       "id": "photo-3",
       "image": "assets/awards-and-achievements/photos/achievement-01-03.webp",
-      "title": "Model UN recognition",
+      "title": "IIUCMUN'2020 ",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "Receiving an award as an Outstanding delegate",
       "sourcePage": 1
     },
     {
       "id": "photo-5",
       "image": "assets/events/photos/achievement-02-01.webp",
-      "title": "Classical dance on stage",
+      "title": "East Delta University Orientation",
       "category": "Events",
       "description": "Dance, performance and cultural exchange are an important part of my life.",
       "sourcePage": 2
@@ -718,7 +682,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "photo-16",
       "image": "assets/debates-and-muns/photos/achievement-03-05.webp",
-      "title": "Working with fellow delegates",
+      "title": "LUMUN'2020",
       "category": "Debates and MUNs",
       "description": "Developing ideas through research, public speaking and discussion.",
       "sourcePage": 3
@@ -726,9 +690,9 @@ window.PORTFOLIO_DATA = {
     {
       "id": "photo-20",
       "image": "assets/volunteering-activities/photos/achievement-04-04.webp",
-      "title": "Volunteering together",
+      "title": "A project of Teaching Street kids",
       "category": "Volunteering Activities",
-      "description": "Working with others through community engagement and service.",
+      "description": "",
       "sourcePage": 4
     },
     {
@@ -736,31 +700,31 @@ window.PORTFOLIO_DATA = {
       "image": "assets/awards-and-achievements/photos/achievement-01-01.webp",
       "title": "A collection of milestones",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "Certificates, awards, and recognition from my extracurricular activities and academic journey so far",
       "sourcePage": 1
     },
     {
       "id": "photo-8",
       "image": "assets/events/photos/achievement-02-04.webp",
-      "title": "Performing together",
+      "title": "National Children Award Ceremony",
       "category": "Events",
-      "description": "Dance, performance and cultural exchange are an important part of my life.",
+      "description": ".",
       "sourcePage": 2
     },
     {
       "id": "photo-12",
       "image": "assets/debates-and-muns/photos/achievement-03-01.webp",
-      "title": "At a Model UN conference",
+      "title": "71'MUN ",
       "category": "Debates and MUNs",
-      "description": "Developing ideas through research, public speaking and discussion.",
+      "description": "",
       "sourcePage": 3
     },
     {
       "id": "photo-22",
       "image": "assets/awards-and-achievements/certificates/achievement-05-02.webp",
-      "title": "IIUC Model UN participation certificate",
+      "title": "IIUC Model UN Outstanding delegate certificate",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "A certificate of participation from IIUC Model United Nations.",
+      "description": "",
       "sourcePage": 5,
       "fit": "contain"
     },
@@ -769,39 +733,39 @@ window.PORTFOLIO_DATA = {
       "image": "assets/awards-and-achievements/photos/achievement-06-03.webp",
       "title": "Humanity Award of Merit",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 6
     },
     {
       "id": "photo-2",
       "image": "assets/awards-and-achievements/photos/achievement-01-02.webp",
-      "title": "An award ceremony",
+      "title": "Receiving Chairman Award from Chittagong Port Authority for Classical Dance ",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 1
     },
     {
       "id": "photo-4",
       "image": "assets/awards-and-achievements/photos/achievement-01-04.webp",
-      "title": "Debate competition",
+      "title": "East Delta University Inter Debate competition Champions",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 1
     },
     {
       "id": "photo-6",
       "image": "assets/events/photos/achievement-02-02.webp",
-      "title": "Dance performance",
+      "title": "Bharatnattyam ",
       "category": "Events",
-      "description": "Dance, performance and cultural exchange are an important part of my life.",
+      "description": "",
       "sourcePage": 2
     },
     {
       "id": "photo-7",
       "image": "assets/events/photos/achievement-02-03.webp",
-      "title": "A cultural celebration",
+      "title": "Bangladesh-Srilanka Friendship Celebration",
       "category": "Events",
-      "description": "Dance, performance and cultural exchange are an important part of my life.",
+      "description": "",
       "sourcePage": 2
     },
     {
@@ -809,31 +773,23 @@ window.PORTFOLIO_DATA = {
       "image": "assets/events/photos/achievement-02-05.webp",
       "title": "Dance and collaboration",
       "category": "Events",
-      "description": "Dance, performance and cultural exchange are an important part of my life.",
-      "sourcePage": 2
-    },
-    {
-      "id": "photo-11",
-      "image": "assets/events/photos/achievement-02-07.webp",
-      "title": "Culture in conversation",
-      "category": "Events",
-      "description": "Dance, performance and cultural exchange are an important part of my life.",
+      "description": "",
       "sourcePage": 2
     },
     {
       "id": "photo-14",
       "image": "assets/debates-and-muns/photos/achievement-03-03.webp",
-      "title": "Debate and discussion",
+      "title": "Debate Competition organized by EDUDS",
       "category": "Debates and MUNs",
-      "description": "Developing ideas through research, public speaking and discussion.",
+      "description": "",
       "sourcePage": 3
     },
     {
       "id": "photo-15",
       "image": "assets/debates-and-muns/photos/achievement-03-04.webp",
-      "title": "Preparing a position",
+      "title": "BUGMUN 2020",
       "category": "Debates and MUNs",
-      "description": "Developing ideas through research, public speaking and discussion.",
+      "description": "as Delegate of Israel",
       "sourcePage": 3
     },
     {
@@ -841,7 +797,7 @@ window.PORTFOLIO_DATA = {
       "image": "assets/volunteering-activities/photos/achievement-04-01.webp",
       "title": "Community outreach",
       "category": "Volunteering Activities",
-      "description": "Working with others through community engagement and service.",
+      "description": "A free teaching campaign ",
       "sourcePage": 4
     },
     {
@@ -849,15 +805,15 @@ window.PORTFOLIO_DATA = {
       "image": "assets/volunteering-activities/photos/achievement-04-03.webp",
       "title": "A community visit",
       "category": "Volunteering Activities",
-      "description": "Working with others through community engagement and service.",
+      "description": "",
       "sourcePage": 4
     },
     {
       "id": "photo-21",
       "image": "assets/awards-and-achievements/certificates/achievement-05-01.webp",
-      "title": "71MUN certificate",
+      "title": "71MUN Special Mention certificate",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 5,
       "fit": "contain"
     },
@@ -866,7 +822,7 @@ window.PORTFOLIO_DATA = {
       "image": "assets/awards-and-achievements/certificates/achievement-05-03.webp",
       "title": "Engineering contest participation",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 5,
       "fit": "contain"
     },
@@ -875,7 +831,7 @@ window.PORTFOLIO_DATA = {
       "image": "assets/awards-and-achievements/certificates/achievement-05-04.webp",
       "title": "Debate championship certificate",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 5,
       "fit": "contain"
     },
@@ -884,41 +840,41 @@ window.PORTFOLIO_DATA = {
       "image": "assets/awards-and-achievements/certificates/achievement-05-05.webp",
       "title": "BRAC Global Model UN participation",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 5,
       "fit": "contain"
     },
     {
       "id": "photo-26",
       "image": "assets/awards-and-achievements/certificates/achievement-05-06.webp",
-      "title": "NSU Model UN certificate",
+      "title": "Special Mention Certificate at NSUIMUN",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 5,
       "fit": "contain"
     },
     {
       "id": "photo-27",
       "image": "assets/awards-and-achievements/photos/achievement-06-01.webp",
-      "title": "A debate championship",
+      "title": "Champion Crest and Bestspeaker Medal ",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 6
     },
     {
       "id": "photo-28",
       "image": "assets/awards-and-achievements/photos/achievement-06-02.webp",
-      "title": "Model UN milestones",
+      "title": "Outsanding delegate Award at NSUIMUN'2019",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 6
     },
     {
       "id": "photo-30",
       "image": "assets/awards-and-achievements/photos/achievement-06-04.webp",
-      "title": "Delegate recognition",
+      "title": "Outstanding delegate Award at IIUCMUN",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 6
     },
     {
@@ -926,11 +882,11 @@ window.PORTFOLIO_DATA = {
       "image": "assets/awards-and-achievements/photos/achievement-06-05.webp",
       "title": "Special Mention recognition",
       "category": "Awards and Achievements (including Certificates)",
-      "description": "Certificates, awards and recognition from my extracurricular activities.",
+      "description": "",
       "sourcePage": 6
     }
   ],
-  "version": "2026-12-01-ai-researcher-headline",
+  "version": "2026-12-01-recovered-owner-edits",
   "media": [
     {
       "title": "In conversation with Youth Shanghai News",
@@ -950,7 +906,8 @@ window.PORTFOLIO_DATA = {
     "professional-academic-copy-20261130",
     "course-project-repositories-20261201",
     "remove-abca-mofa-activity-20261201",
-    "ai-researcher-headline-20261201"
+    "ai-researcher-headline-20261201",
+    "recover-owner-gallery-20261201"
   ],
   "videos": [
     {
@@ -1242,6 +1199,1198 @@ window.PORTFOLIO_DATA = {
       "key": "remove-abca-mofa-activity-20261201",
       "removeIds": [
         "activity-abca"
+      ]
+    }
+  ],
+  "draftRecoveryUpdates": [
+    {
+      "key": "recover-owner-gallery-20261201",
+      "baseGallery": [
+        {
+          "id": "certificate-shikhte-moja-2025",
+          "image": "assets/awards-and-achievements/certificates/shikhte-moja-third-prize-2025.webp",
+          "title": "Shikhte Moja · Third Prize certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Third Prize for the Donghua University Shikhte Moja project in the Shanghai (Baoshan) Youth Innovation and Entrepreneurship Competition, dated 8 July 2025. The certificate lists Nafisa Rumman Sauda as team leader.",
+          "fit": "contain"
+        },
+        {
+          "id": "event-innovation-presentation-2025",
+          "image": "assets/events/photos/innovation-presentation-2025.webp",
+          "title": "Innovation and entrepreneurship presentation",
+          "category": "Events",
+          "description": "Presenting at an innovation and entrepreneurship event in 2025.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-157",
+          "image": "assets/debates-and-muns/photos/mun-157-enhanced.webp",
+          "title": "Model UN delegates · Representing Tunisia",
+          "category": "Debates and MUNs",
+          "description": "With fellow Model UN delegates, holding country placards between committee sessions.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-158",
+          "image": "assets/debates-and-muns/photos/mun-158-enhanced.webp",
+          "title": "Debate preparation with teammates",
+          "category": "Debates and MUNs",
+          "description": "Preparing arguments and reviewing notes with fellow debate participants.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-159",
+          "image": "assets/debates-and-muns/photos/mun-159-enhanced.webp",
+          "title": "Model UN · Committee group photograph",
+          "category": "Debates and MUNs",
+          "description": "A group photograph with fellow delegates at a Model United Nations conference.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-161",
+          "image": "assets/debates-and-muns/photos/mun-161-enhanced.webp",
+          "title": "Classroom debate and discussion",
+          "category": "Debates and MUNs",
+          "description": "A classroom debate session, with participants presenting and discussing their arguments.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-163",
+          "image": "assets/debates-and-muns/photos/mun-163-enhanced.webp",
+          "title": "Model UN · Food and agriculture committee",
+          "category": "Debates and MUNs",
+          "description": "With fellow delegates at a Model UN committee focused on food and agriculture.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-164",
+          "image": "assets/debates-and-muns/photos/mun-164-enhanced.webp",
+          "title": "Working through a committee session",
+          "category": "Debates and MUNs",
+          "description": "Research, note-taking and discussion with fellow Model UN delegates.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-165",
+          "image": "assets/debates-and-muns/photos/mun-165-enhanced.webp",
+          "title": "Model UN · Human Rights Council committee",
+          "category": "Debates and MUNs",
+          "description": "With fellow delegates at a Model UN Human Rights Council committee.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-167",
+          "image": "assets/debates-and-muns/photos/mun-167-enhanced.webp",
+          "title": "Between committee sessions",
+          "category": "Debates and MUNs",
+          "description": "Sharing a moment with fellow Model UN participants and their country placards.",
+          "fit": "contain"
+        },
+        {
+          "id": "new-activity-40",
+          "image": "assets/events/photos/new-activity-40.webp",
+          "title": "Cultural gathering, October 2026",
+          "category": "Events",
+          "description": "With fellow participants at a community cultural event on 31 October 2026."
+        },
+        {
+          "id": "new-activity-41",
+          "image": "assets/events/photos/new-activity-41.webp",
+          "title": "Bangladeshi culture on stage",
+          "category": "Events",
+          "description": "Sharing Bangladeshi dance and culture through a stage performance."
+        },
+        {
+          "id": "new-activity-42",
+          "image": "assets/events/photos/new-activity-42.webp",
+          "title": "Connecting through culture",
+          "category": "Events",
+          "description": "A shared moment with fellow participants at the cultural gathering."
+        },
+        {
+          "id": "new-activity-43",
+          "image": "assets/events/photos/new-activity-43.webp",
+          "title": "A dance in conversation",
+          "category": "Events",
+          "description": "Performing together on a community stage."
+        },
+        {
+          "id": "new-activity-44",
+          "image": "assets/events/photos/new-activity-44.webp",
+          "title": "Movement, music and tradition",
+          "category": "Events",
+          "description": "A moment from a Bangladeshi cultural dance performance."
+        },
+        {
+          "id": "new-activity-45",
+          "image": "assets/events/photos/new-activity-45.webp",
+          "title": "Behind the performances",
+          "category": "Events",
+          "description": "Celebrating with participants in cultural dress."
+        },
+        {
+          "id": "new-activity-46",
+          "image": "assets/events/photos/new-activity-46.webp",
+          "title": "An afternoon of cultural exchange",
+          "category": "Events",
+          "description": "With fellow participants outdoors at the event venue."
+        },
+        {
+          "id": "new-activity-47",
+          "image": "assets/events/photos/new-activity-47.webp",
+          "title": "A shared day out",
+          "category": "Events",
+          "description": "A group photograph at an outdoor exhibition display."
+        },
+        {
+          "id": "new-activity-38",
+          "image": "assets/worldskills-shanghai/photos/new-activity-38.webp",
+          "title": "A voice for international student volunteers",
+          "category": "WorldSkills Shanghai",
+          "description": "Speaking as an international student volunteer representative at Donghua University’s WorldSkills Shanghai 2026 event."
+        },
+        {
+          "id": "new-activity-06",
+          "image": "assets/events/photos/new-activity-06.webp",
+          "title": "A dance from Bangladesh",
+          "category": "Events",
+          "description": "A performance at Donghua University’s 11th International Cultural Festival."
+        },
+        {
+          "id": "new-activity-09",
+          "image": "assets/worldskills-shanghai/photos/new-activity-09.webp",
+          "title": "Bangladesh at WorldSkills Shanghai",
+          "category": "WorldSkills Shanghai",
+          "description": "With members of the Bangladesh delegation at WorldSkills Shanghai 2026."
+        },
+        {
+          "id": "new-activity-15",
+          "image": "assets/worldskills-shanghai/photos/new-activity-15.webp",
+          "title": "Youth Daily feature on volunteering",
+          "category": "WorldSkills Shanghai",
+          "description": "A Youth Daily feature dated 19 September 2026 on international volunteering, cultural exchange and preparations for WorldSkills Shanghai 2026.",
+          "fit": "contain"
+        },
+        {
+          "id": "new-activity-20",
+          "image": "assets/volunteering-activities/photos/new-activity-20.webp",
+          "title": "Lei Feng Day community activities",
+          "category": "Volunteering Activities",
+          "description": "Taking part in a community volunteer-service event in 2026."
+        },
+        {
+          "id": "new-activity-24",
+          "image": "assets/community-activities/photos/new-activity-24.webp",
+          "title": "Community services for international residents",
+          "category": "Community Activities",
+          "description": "Joining a community event supporting exchange and engagement among international residents."
+        },
+        {
+          "id": "new-activity-32",
+          "image": "assets/events/photos/new-activity-32.webp",
+          "title": "At the Bangladesh pavilion",
+          "category": "Events",
+          "description": "Representing Bangladeshi culture at Donghua University’s international festival."
+        },
+        {
+          "id": "new-activity-17",
+          "image": "assets/community-activities/photos/new-activity-17.webp",
+          "title": "Trying Chinese calligraphy",
+          "category": "Community Activities",
+          "description": "Learning and creating together through a calligraphy activity."
+        },
+        {
+          "id": "new-activity-35",
+          "image": "assets/awards-and-achievements/photos/new-activity-35.webp",
+          "title": "Volunteer recognition at Donghua",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "At Donghua University’s recognition ceremony for WorldSkills Shanghai 2026 volunteers."
+        },
+        {
+          "id": "new-activity-30",
+          "image": "assets/events/photos/new-activity-30.webp",
+          "title": "Cultural exchange with young learners",
+          "category": "Events",
+          "description": "A group photograph from a cultural education and exchange activity."
+        },
+        {
+          "id": "new-activity-37",
+          "image": "assets/worldskills-shanghai/photos/new-activity-37.webp",
+          "title": "Speaking about the volunteer experience",
+          "category": "WorldSkills Shanghai",
+          "description": "Speaking at a Donghua University event reflecting on volunteer service."
+        },
+        {
+          "id": "new-activity-33",
+          "image": "assets/events/photos/new-activity-33.webp",
+          "title": "Many countries, one stage",
+          "category": "Events",
+          "description": "An international gathering at Donghua University’s 11th International Cultural Festival."
+        },
+        {
+          "id": "new-activity-04",
+          "image": "assets/events/photos/new-activity-04.webp",
+          "title": "Meeting cultures at Donghua",
+          "category": "Events",
+          "description": "At Donghua University’s 11th International Cultural Festival and 6th Study Fair."
+        },
+        {
+          "id": "new-activity-05",
+          "image": "assets/events/photos/new-activity-05.webp",
+          "title": "Bangladesh on the festival stage",
+          "category": "Events",
+          "description": "Sharing Bangladeshi culture at Donghua University’s 11th International Cultural Festival."
+        },
+        {
+          "id": "new-activity-07",
+          "image": "assets/events/photos/new-activity-07.webp",
+          "title": "Performing together at Donghua",
+          "category": "Events",
+          "description": "Dance and cultural exchange at Donghua University’s international festival."
+        },
+        {
+          "id": "new-activity-08",
+          "image": "assets/worldskills-shanghai/photos/new-activity-08.webp",
+          "title": "With the Bangladesh delegation",
+          "category": "WorldSkills Shanghai",
+          "description": "A shared moment at WorldSkills Shanghai 2026."
+        },
+        {
+          "id": "new-activity-10",
+          "image": "assets/worldskills-shanghai/photos/new-activity-10.webp",
+          "title": "An international gathering",
+          "category": "WorldSkills Shanghai",
+          "description": "Connecting with participants at WorldSkills Shanghai 2026."
+        },
+        {
+          "id": "new-activity-11",
+          "image": "assets/worldskills-shanghai/photos/new-activity-11.webp",
+          "title": "WorldSkills, across borders",
+          "category": "WorldSkills Shanghai",
+          "description": "A moment with fellow participants at WorldSkills Shanghai 2026."
+        },
+        {
+          "id": "new-activity-12",
+          "image": "assets/worldskills-shanghai/photos/new-activity-12.webp",
+          "title": "Together as volunteers",
+          "category": "WorldSkills Shanghai",
+          "description": "A group photograph with fellow volunteers."
+        },
+        {
+          "id": "new-activity-13",
+          "image": "assets/worldskills-shanghai/photos/new-activity-13.webp",
+          "title": "A volunteer journey in photographs",
+          "category": "WorldSkills Shanghai",
+          "description": "A collection of moments with Donghua University’s WorldSkills Shanghai 2026 volunteers.",
+          "fit": "contain"
+        },
+        {
+          "id": "new-activity-14",
+          "image": "assets/worldskills-shanghai/photos/new-activity-14.webp",
+          "title": "Supporting the Bangladesh delegation",
+          "category": "WorldSkills Shanghai",
+          "description": "At the WorldSkills Shanghai 2026 competition venue."
+        },
+        {
+          "id": "new-activity-16",
+          "image": "assets/community-activities/photos/new-activity-16.webp",
+          "title": "Learning a traditional craft",
+          "category": "Community Activities",
+          "description": "Sharing a hands-on cultural activity with international participants."
+        },
+        {
+          "id": "new-activity-18",
+          "image": "assets/community-activities/photos/new-activity-18.webp",
+          "title": "Culture around the table",
+          "category": "Community Activities",
+          "description": "A shared traditional food-making activity with international participants."
+        },
+        {
+          "id": "new-activity-19",
+          "image": "assets/community-activities/photos/new-activity-19.webp",
+          "title": "A moment of connection",
+          "category": "Community Activities",
+          "description": "Celebrating friendship during a cultural exchange gathering."
+        },
+        {
+          "id": "new-activity-21",
+          "image": "assets/community-activities/photos/new-activity-21.webp",
+          "title": "Creating together",
+          "category": "Community Activities",
+          "description": "A group photograph following a cultural craft activity."
+        },
+        {
+          "id": "new-activity-22",
+          "image": "assets/events/photos/new-activity-22.webp",
+          "title": "Practising a performance",
+          "category": "Events",
+          "description": "Preparing and rehearsing a stage presentation."
+        },
+        {
+          "id": "new-activity-23",
+          "image": "assets/events/photos/new-activity-23.webp",
+          "title": "Rehearsal, in progress",
+          "category": "Events",
+          "description": "Working together on a stage performance."
+        },
+        {
+          "id": "new-activity-25",
+          "image": "assets/community-activities/photos/new-activity-25.webp",
+          "title": "A community day in Shanghai",
+          "category": "Community Activities",
+          "description": "Sharing a moment with fellow participants at a community event."
+        },
+        {
+          "id": "new-activity-26",
+          "image": "assets/community-activities/photos/new-activity-26.webp",
+          "title": "Exploring the neighbourhood together",
+          "category": "Community Activities",
+          "description": "Taking part in an international community activity in Shanghai."
+        },
+        {
+          "id": "new-activity-27",
+          "image": "assets/community-activities/photos/new-activity-27.webp",
+          "title": "Meeting people through community activities",
+          "category": "Community Activities",
+          "description": "A shared moment during a community event in Shanghai."
+        },
+        {
+          "id": "new-activity-28",
+          "image": "assets/community-activities/photos/new-activity-28.webp",
+          "title": "A gathering across cultures",
+          "category": "Community Activities",
+          "description": "International participants coming together at a community cultural event."
+        },
+        {
+          "id": "new-activity-29",
+          "image": "assets/community-activities/photos/new-activity-29.webp",
+          "title": "Culture and community",
+          "category": "Community Activities",
+          "description": "A group photograph at a cross-cultural community gathering."
+        },
+        {
+          "id": "new-activity-31",
+          "image": "assets/community-activities/photos/new-activity-31.webp",
+          "title": "Learning through a museum visit",
+          "category": "Community Activities",
+          "description": "With fellow participants during a cultural and historical visit in Shanghai."
+        },
+        {
+          "id": "new-activity-34",
+          "image": "assets/worldskills-shanghai/photos/new-activity-34.webp",
+          "title": "Celebrating volunteer service",
+          "category": "WorldSkills Shanghai",
+          "description": "A group photograph at Donghua University’s volunteer-service recognition event."
+        },
+        {
+          "id": "new-activity-36",
+          "image": "assets/worldskills-shanghai/photos/new-activity-36.webp",
+          "title": "A shared commitment to service",
+          "category": "WorldSkills Shanghai",
+          "description": "With fellow participants at Donghua University’s volunteer-service recognition event."
+        },
+        {
+          "id": "new-activity-39",
+          "image": "assets/worldskills-shanghai/photos/new-activity-39.webp",
+          "title": "Reflecting on volunteering at Donghua",
+          "category": "WorldSkills Shanghai",
+          "description": "A moment from Donghua University’s volunteer-service event."
+        },
+        {
+          "id": "photo-10",
+          "image": "assets/events/photos/achievement-02-06.webp",
+          "title": "Global Partnership Week, SUES",
+          "category": "Events",
+          "description": "Representing Bangladeshi culture through dance at Shanghai University of Engineering Science Global Partnership Week, 2023."
+        },
+        {
+          "id": "photo-13",
+          "image": "assets/debates-and-muns/photos/achievement-03-02.webp",
+          "title": "Speaking as a delegate",
+          "category": "Debates and MUNs",
+          "description": "Developing ideas through research, public speaking and discussion."
+        },
+        {
+          "id": "photo-18",
+          "image": "assets/volunteering-activities/photos/achievement-04-02.webp",
+          "title": "A community clean-up",
+          "category": "Volunteering Activities",
+          "description": "Working with others through community engagement and service."
+        },
+        {
+          "id": "photo-3",
+          "image": "assets/awards-and-achievements/photos/achievement-01-03.webp",
+          "title": "Model UN recognition",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-5",
+          "image": "assets/events/photos/achievement-02-01.webp",
+          "title": "Classical dance on stage",
+          "category": "Events",
+          "description": "Dance, performance and cultural exchange are an important part of my life."
+        },
+        {
+          "id": "photo-16",
+          "image": "assets/debates-and-muns/photos/achievement-03-05.webp",
+          "title": "Working with fellow delegates",
+          "category": "Debates and MUNs",
+          "description": "Developing ideas through research, public speaking and discussion."
+        },
+        {
+          "id": "photo-20",
+          "image": "assets/volunteering-activities/photos/achievement-04-04.webp",
+          "title": "Volunteering together",
+          "category": "Volunteering Activities",
+          "description": "Working with others through community engagement and service."
+        },
+        {
+          "id": "photo-1",
+          "image": "assets/awards-and-achievements/photos/achievement-01-01.webp",
+          "title": "A collection of milestones",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-8",
+          "image": "assets/events/photos/achievement-02-04.webp",
+          "title": "Performing together",
+          "category": "Events",
+          "description": "Dance, performance and cultural exchange are an important part of my life."
+        },
+        {
+          "id": "photo-12",
+          "image": "assets/debates-and-muns/photos/achievement-03-01.webp",
+          "title": "At a Model UN conference",
+          "category": "Debates and MUNs",
+          "description": "Developing ideas through research, public speaking and discussion."
+        },
+        {
+          "id": "photo-22",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-02.webp",
+          "title": "IIUC Model UN participation certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "A certificate of participation from IIUC Model United Nations.",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-29",
+          "image": "assets/awards-and-achievements/photos/achievement-06-03.webp",
+          "title": "Humanity Award of Merit",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-2",
+          "image": "assets/awards-and-achievements/photos/achievement-01-02.webp",
+          "title": "An award ceremony",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-4",
+          "image": "assets/awards-and-achievements/photos/achievement-01-04.webp",
+          "title": "Debate competition",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-6",
+          "image": "assets/events/photos/achievement-02-02.webp",
+          "title": "Dance performance",
+          "category": "Events",
+          "description": "Dance, performance and cultural exchange are an important part of my life."
+        },
+        {
+          "id": "photo-7",
+          "image": "assets/events/photos/achievement-02-03.webp",
+          "title": "A cultural celebration",
+          "category": "Events",
+          "description": "Dance, performance and cultural exchange are an important part of my life."
+        },
+        {
+          "id": "photo-9",
+          "image": "assets/events/photos/achievement-02-05.webp",
+          "title": "Dance and collaboration",
+          "category": "Events",
+          "description": "Dance, performance and cultural exchange are an important part of my life."
+        },
+        {
+          "id": "photo-11",
+          "image": "assets/events/photos/achievement-02-07.webp",
+          "title": "Culture in conversation",
+          "category": "Events",
+          "description": "Dance, performance and cultural exchange are an important part of my life."
+        },
+        {
+          "id": "photo-14",
+          "image": "assets/debates-and-muns/photos/achievement-03-03.webp",
+          "title": "Debate and discussion",
+          "category": "Debates and MUNs",
+          "description": "Developing ideas through research, public speaking and discussion."
+        },
+        {
+          "id": "photo-15",
+          "image": "assets/debates-and-muns/photos/achievement-03-04.webp",
+          "title": "Preparing a position",
+          "category": "Debates and MUNs",
+          "description": "Developing ideas through research, public speaking and discussion."
+        },
+        {
+          "id": "photo-17",
+          "image": "assets/volunteering-activities/photos/achievement-04-01.webp",
+          "title": "Community outreach",
+          "category": "Volunteering Activities",
+          "description": "Working with others through community engagement and service."
+        },
+        {
+          "id": "photo-19",
+          "image": "assets/volunteering-activities/photos/achievement-04-03.webp",
+          "title": "A community visit",
+          "category": "Volunteering Activities",
+          "description": "Working with others through community engagement and service."
+        },
+        {
+          "id": "photo-21",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-01.webp",
+          "title": "71MUN certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities.",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-23",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-03.webp",
+          "title": "Engineering contest participation",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities.",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-24",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-04.webp",
+          "title": "Debate championship certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities.",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-25",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-05.webp",
+          "title": "BRAC Global Model UN participation",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities.",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-26",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-06.webp",
+          "title": "NSU Model UN certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities.",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-27",
+          "image": "assets/awards-and-achievements/photos/achievement-06-01.webp",
+          "title": "A debate championship",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-28",
+          "image": "assets/awards-and-achievements/photos/achievement-06-02.webp",
+          "title": "Model UN milestones",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-30",
+          "image": "assets/awards-and-achievements/photos/achievement-06-04.webp",
+          "title": "Delegate recognition",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        },
+        {
+          "id": "photo-31",
+          "image": "assets/awards-and-achievements/photos/achievement-06-05.webp",
+          "title": "Special Mention recognition",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards and recognition from my extracurricular activities."
+        }
+      ],
+      "recoveredGallery": [
+        {
+          "id": "eff991b9-0c5b-4909-9237-be43c3d6c414",
+          "image": "assets/community-activities/photos/photo-eff991b9-0c5b-4909-9237-be43c3d6c414.webp",
+          "title": "Certificate  of Special Honor for participating in 11th Cultural festival",
+          "category": "Community Activities",
+          "description": ""
+        },
+        {
+          "id": "8af06aa6-a80d-4afb-9bb1-e0eba2874351",
+          "image": "assets/community-activities/photos/photo-8af06aa6-a80d-4afb-9bb1-e0eba2874351.webp",
+          "title": "Woking in a School in SHanghai as an ESL teacher",
+          "category": "Community Activities",
+          "description": ""
+        },
+        {
+          "id": "2e8998cd-d564-4b11-bb16-a83347a8fa32",
+          "image": "assets/community-activities/photos/photo-2e8998cd-d564-4b11-bb16-a83347a8fa32.webp",
+          "title": "Drama Camp Beijing 2024",
+          "category": "Community Activities",
+          "description": ""
+        },
+        {
+          "id": "c0855e2f-ad08-4af0-a87f-0b5c18c8b6dc",
+          "image": "assets/community-activities/photos/photo-c0855e2f-ad08-4af0-a87f-0b5c18c8b6dc.webp",
+          "title": "Beloved Colleagues from Drama Camp Beijing 2024",
+          "category": "Community Activities",
+          "description": ""
+        },
+        {
+          "id": "0e82a707-5df9-428b-b4e6-f170cb30d644",
+          "image": "assets/teaching-kids-esl/photos/photo-0e82a707-5df9-428b-b4e6-f170cb30d644.webp",
+          "title": "Serving as an ESL teacher in a Drama Camp 2024",
+          "category": "Teaching Kids as ESL Teacher",
+          "description": ""
+        },
+        {
+          "id": "certificate-shikhte-moja-2025",
+          "image": "assets/awards-and-achievements/certificates/shikhte-moja-third-prize-2025.webp",
+          "title": "Shikhte Moja · Third Prize certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Third Prize for the Donghua University Shikhte Moja project in the Shanghai (Baoshan) Youth Innovation and Entrepreneurship Competition, dated 8 July 2025. The certificate lists Nafisa Rumman Sauda as team leader.",
+          "fit": "contain"
+        },
+        {
+          "id": "event-innovation-presentation-2025",
+          "image": "assets/events/photos/innovation-presentation-2025.webp",
+          "title": "Baoshan Youth Competition",
+          "category": "Events",
+          "description": "Presenting at an innovation and entrepreneurship event in 2025.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-157",
+          "image": "assets/debates-and-muns/photos/mun-157-enhanced.webp",
+          "title": "CoU MUN 2018 · Representing Tunisia",
+          "category": "Debates and MUNs",
+          "description": "With fellow Model UN delegates, holding country placards between committee sessions.",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-158",
+          "image": "assets/debates-and-muns/photos/mun-158-enhanced.webp",
+          "title": "EDU Intra debate COmpetition FInal 2021",
+          "category": "Debates and MUNs",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-159",
+          "image": "assets/debates-and-muns/photos/mun-159-enhanced.webp",
+          "title": "CoUMUN 2018",
+          "category": "Debates and MUNs",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-161",
+          "image": "assets/debates-and-muns/photos/mun-161-enhanced.webp",
+          "title": "Bangladesh Women Association School Classroom debate and discussion",
+          "category": "Debates and MUNs",
+          "description": "Serving as a Judge",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-163",
+          "image": "assets/debates-and-muns/photos/mun-163-enhanced.webp",
+          "title": "CVASUMUN · FAO committee",
+          "category": "Debates and MUNs",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-164",
+          "image": "assets/debates-and-muns/photos/mun-164-enhanced.webp",
+          "title": "CVASUMUN 2019",
+          "category": "Debates and MUNs",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "mun-165",
+          "image": "assets/debates-and-muns/photos/mun-165-enhanced.webp",
+          "title": "NSUIMUN 2019 · UNHRC committee",
+          "category": "Debates and MUNs",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "new-activity-41",
+          "image": "assets/events/photos/new-activity-41.webp",
+          "title": "Representing Bangladesh proudly",
+          "category": "Events",
+          "description": "Sharing Bangladeshi dance and culture through a stage performance."
+        },
+        {
+          "id": "new-activity-43",
+          "image": "assets/events/photos/new-activity-43.webp",
+          "title": "A dance performance at Chedun Town Gala ",
+          "category": "Events",
+          "description": "Performing together on a community stage."
+        },
+        {
+          "id": "new-activity-44",
+          "image": "assets/events/photos/new-activity-44.webp",
+          "title": "A dance performance at Chedun Town Gala ",
+          "category": "Events",
+          "description": "A moment from a Bangladeshi cultural dance performance."
+        },
+        {
+          "id": "new-activity-45",
+          "image": "assets/events/photos/new-activity-45.webp",
+          "title": "Cultural Exchange ",
+          "category": "Events",
+          "description": "Celebrating with participants in cultural dress."
+        },
+        {
+          "id": "new-activity-06",
+          "image": "assets/events/photos/new-activity-06.webp",
+          "title": "Reprenting Bangladesh",
+          "category": "Events",
+          "description": "A performance at Donghua University’s 11th International Cultural Festival."
+        },
+        {
+          "id": "new-activity-09",
+          "image": "assets/worldskills-shanghai/photos/new-activity-09.webp",
+          "title": "Bangladesh at WorldSkills Shanghai",
+          "category": "WorldSkills Shanghai",
+          "description": "With members of the Bangladesh delegation at WorldSkills Shanghai 2026."
+        },
+        {
+          "id": "new-activity-15",
+          "image": "assets/worldskills-shanghai/photos/new-activity-15.webp",
+          "title": "Youth Daily Newspaper feature on volunteering Journey as an International Student",
+          "category": "WorldSkills Shanghai",
+          "description": "A Youth Daily feature dated 19 September 2026 on international volunteering, cultural exchange and preparations for WorldSkills Shanghai 2026.",
+          "fit": "contain"
+        },
+        {
+          "id": "new-activity-20",
+          "image": "assets/volunteering-activities/photos/new-activity-20.webp",
+          "title": "Lei Feng Day community activities",
+          "category": "Volunteering Activities",
+          "description": "Taking part in a community volunteer-service event in 2026."
+        },
+        {
+          "id": "new-activity-24",
+          "image": "assets/community-activities/photos/new-activity-24.webp",
+          "title": "Community services for international residents",
+          "category": "Community Activities",
+          "description": "Joining a community event supporting exchange and engagement among international residents."
+        },
+        {
+          "id": "new-activity-32",
+          "image": "assets/events/photos/new-activity-32.webp",
+          "title": "At the Bangladesh pavilion",
+          "category": "Events",
+          "description": "Representing Bangladeshi culture at Donghua University’s international festival."
+        },
+        {
+          "id": "new-activity-17",
+          "image": "assets/community-activities/photos/new-activity-17.webp",
+          "title": "Trying Chinese calligraphy",
+          "category": "Community Activities",
+          "description": "Learning and creating together through a calligraphy activity."
+        },
+        {
+          "id": "new-activity-35",
+          "image": "assets/awards-and-achievements/photos/new-activity-35.webp",
+          "title": "Best Volunteer Award for World Skills Shanghai ",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "At Donghua University’s recognition ceremony for WorldSkills Shanghai 2026 volunteers."
+        },
+        {
+          "id": "new-activity-30",
+          "image": "assets/events/photos/new-activity-30.webp",
+          "title": "Cultural exchange program with young learners",
+          "category": "Events",
+          "description": "A group photograph from a cultural education and exchange activity."
+        },
+        {
+          "id": "new-activity-37",
+          "image": "assets/worldskills-shanghai/photos/new-activity-37.webp",
+          "title": "A Speech at CIIE opening Ceremony, shanring my experiences and Journey",
+          "category": "Volunteering Activities",
+          "description": "Speaking as an international student volunteer representative"
+        },
+        {
+          "id": "new-activity-33",
+          "image": "assets/events/photos/new-activity-33.webp",
+          "title": "Waving Bangladeshi flag Proudly",
+          "category": "Events",
+          "description": "An international gathering at Donghua University’s 11th International Cultural Festival."
+        },
+        {
+          "id": "new-activity-04",
+          "image": "assets/events/photos/new-activity-04.webp",
+          "title": "Meeting cultures at Donghua",
+          "category": "Events",
+          "description": "At Donghua University’s 11th International Cultural Festival and 6th Study Fair."
+        },
+        {
+          "id": "new-activity-05",
+          "image": "assets/events/photos/new-activity-05.webp",
+          "title": "Bangladesh on the festival stage",
+          "category": "Events",
+          "description": "Sharing Bangladeshi culture at Donghua University’s 11th International Cultural Festival."
+        },
+        {
+          "id": "new-activity-08",
+          "image": "assets/worldskills-shanghai/photos/new-activity-08.webp",
+          "title": "With the Bangladesh delegation",
+          "category": "WorldSkills Shanghai",
+          "description": "A shared moment at WorldSkills Shanghai 2026."
+        },
+        {
+          "id": "new-activity-10",
+          "image": "assets/worldskills-shanghai/photos/new-activity-10.webp",
+          "title": "With The World Skills Representitives ",
+          "category": "WorldSkills Shanghai",
+          "description": ""
+        },
+        {
+          "id": "new-activity-11",
+          "image": "assets/worldskills-shanghai/photos/new-activity-11.webp",
+          "title": "WorldSkills, Closing Ceremony",
+          "category": "WorldSkills Shanghai",
+          "description": "With the Delegates at WorldSkills Shanghai 2026."
+        },
+        {
+          "id": "new-activity-12",
+          "image": "assets/worldskills-shanghai/photos/new-activity-12.webp",
+          "title": "Together as volunteers",
+          "category": "WorldSkills Shanghai",
+          "description": "A group photograph with fellow volunteers."
+        },
+        {
+          "id": "new-activity-13",
+          "image": "assets/worldskills-shanghai/photos/new-activity-13.webp",
+          "title": "Donghua University’s WorldSkills Shanghai 2026 volunteers.",
+          "category": "WorldSkills Shanghai",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "new-activity-14",
+          "image": "assets/worldskills-shanghai/photos/new-activity-14.webp",
+          "title": "Supporting the Bangladesh delegation",
+          "category": "WorldSkills Shanghai",
+          "description": "At the WorldSkills Shanghai 2026 competition venue."
+        },
+        {
+          "id": "new-activity-16",
+          "image": "assets/community-activities/photos/new-activity-16.webp",
+          "title": "Learning a traditional craft",
+          "category": "Community Activities",
+          "description": "Sharing a hands-on cultural activity with international participants."
+        },
+        {
+          "id": "new-activity-18",
+          "image": "assets/community-activities/photos/new-activity-18.webp",
+          "title": "Culture around the table",
+          "category": "Community Activities",
+          "description": "A shared traditional food-making activity with international participants."
+        },
+        {
+          "id": "new-activity-19",
+          "image": "assets/community-activities/photos/new-activity-19.webp",
+          "title": "A moment of connection",
+          "category": "Community Activities",
+          "description": "Celebrating friendship during a cultural exchange gathering."
+        },
+        {
+          "id": "new-activity-21",
+          "image": "assets/community-activities/photos/new-activity-21.webp",
+          "title": "Creating together",
+          "category": "Community Activities",
+          "description": "A group photograph following a cultural craft activity."
+        },
+        {
+          "id": "new-activity-22",
+          "image": "assets/events/photos/new-activity-22.webp",
+          "title": "A speech on My journey in Shanghai",
+          "category": "Events",
+          "description": "In the World Skills Competition, I proudly shared my journey in China through a speech and drama"
+        },
+        {
+          "id": "new-activity-25",
+          "image": "assets/community-activities/photos/new-activity-25.webp",
+          "title": "Team Donghua University won at the activity",
+          "category": "Community Activities",
+          "description": ""
+        },
+        {
+          "id": "new-activity-26",
+          "image": "assets/community-activities/photos/new-activity-26.webp",
+          "title": "Exploring the neighbourhood together with the Humanoid AI rbots",
+          "category": "Community Activities",
+          "description": ""
+        },
+        {
+          "id": "new-activity-27",
+          "image": "assets/community-activities/photos/new-activity-27.webp",
+          "title": "Meeting people through community activities",
+          "category": "Community Activities",
+          "description": "A shared moment during a community event in Shanghai."
+        },
+        {
+          "id": "new-activity-28",
+          "image": "assets/community-activities/photos/new-activity-28.webp",
+          "title": "Cultural Exchange program",
+          "category": "Community Activities",
+          "description": "International participants coming together at a community cultural event."
+        },
+        {
+          "id": "new-activity-31",
+          "image": "assets/community-activities/photos/new-activity-31.webp",
+          "title": "Serving at 2nd National memorial hall of CPC",
+          "category": "Community Activities",
+          "description": "With fellow participants during a cultural and historical visit in Shanghai."
+        },
+        {
+          "id": "new-activity-34",
+          "image": "assets/worldskills-shanghai/photos/new-activity-34.webp",
+          "title": "Celebrating volunteer service",
+          "category": "Volunteering Activities",
+          "description": "With fellow participants at Donghua University’s volunteer-service recognition event."
+        },
+        {
+          "id": "new-activity-39",
+          "image": "assets/worldskills-shanghai/photos/new-activity-39.webp",
+          "title": "Reflecting on volunteering at Donghua",
+          "category": "WorldSkills Shanghai",
+          "description": "A moment from Donghua University’s volunteer-service event."
+        },
+        {
+          "id": "photo-10",
+          "image": "assets/events/photos/achievement-02-06.webp",
+          "title": "Global Partnership Week, SUES",
+          "category": "Events",
+          "description": "Representing Bangladeshi culture through dance at Shanghai University of Engineering Science Global Partnership Week, 2023."
+        },
+        {
+          "id": "photo-13",
+          "image": "assets/debates-and-muns/photos/achievement-03-02.webp",
+          "title": "BUGMUN, 2020",
+          "category": "Debates and MUNs",
+          "description": "Developing ideas through research, public speaking and discussion."
+        },
+        {
+          "id": "photo-18",
+          "image": "assets/volunteering-activities/photos/achievement-04-02.webp",
+          "title": "A community clean-up",
+          "category": "Volunteering Activities",
+          "description": "Working with others through community engagement and service."
+        },
+        {
+          "id": "photo-3",
+          "image": "assets/awards-and-achievements/photos/achievement-01-03.webp",
+          "title": "IIUCMUN'2020 ",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Receiving an award as an Outstanding delegate"
+        },
+        {
+          "id": "photo-5",
+          "image": "assets/events/photos/achievement-02-01.webp",
+          "title": "East Delta University Orientation",
+          "category": "Events",
+          "description": "Dance, performance and cultural exchange are an important part of my life."
+        },
+        {
+          "id": "photo-16",
+          "image": "assets/debates-and-muns/photos/achievement-03-05.webp",
+          "title": "LUMUN'2020",
+          "category": "Debates and MUNs",
+          "description": "Developing ideas through research, public speaking and discussion."
+        },
+        {
+          "id": "photo-20",
+          "image": "assets/volunteering-activities/photos/achievement-04-04.webp",
+          "title": "A project of Teaching Street kids",
+          "category": "Volunteering Activities",
+          "description": ""
+        },
+        {
+          "id": "photo-1",
+          "image": "assets/awards-and-achievements/photos/achievement-01-01.webp",
+          "title": "A collection of milestones",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "Certificates, awards, and recognition from my extracurricular activities and academic journey so far"
+        },
+        {
+          "id": "photo-8",
+          "image": "assets/events/photos/achievement-02-04.webp",
+          "title": "National Children Award Ceremony",
+          "category": "Events",
+          "description": "."
+        },
+        {
+          "id": "photo-12",
+          "image": "assets/debates-and-muns/photos/achievement-03-01.webp",
+          "title": "71'MUN ",
+          "category": "Debates and MUNs",
+          "description": ""
+        },
+        {
+          "id": "photo-22",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-02.webp",
+          "title": "IIUC Model UN Outstanding delegate certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-29",
+          "image": "assets/awards-and-achievements/photos/achievement-06-03.webp",
+          "title": "Humanity Award of Merit",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": ""
+        },
+        {
+          "id": "photo-2",
+          "image": "assets/awards-and-achievements/photos/achievement-01-02.webp",
+          "title": "Receiving Chairman Award from Chittagong Port Authority for Classical Dance ",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": ""
+        },
+        {
+          "id": "photo-4",
+          "image": "assets/awards-and-achievements/photos/achievement-01-04.webp",
+          "title": "East Delta University Inter Debate competition Champions",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": ""
+        },
+        {
+          "id": "photo-6",
+          "image": "assets/events/photos/achievement-02-02.webp",
+          "title": "Bharatnattyam ",
+          "category": "Events",
+          "description": ""
+        },
+        {
+          "id": "photo-7",
+          "image": "assets/events/photos/achievement-02-03.webp",
+          "title": "Bangladesh-Srilanka Friendship Celebration",
+          "category": "Events",
+          "description": ""
+        },
+        {
+          "id": "photo-9",
+          "image": "assets/events/photos/achievement-02-05.webp",
+          "title": "Dance and collaboration",
+          "category": "Events",
+          "description": ""
+        },
+        {
+          "id": "photo-14",
+          "image": "assets/debates-and-muns/photos/achievement-03-03.webp",
+          "title": "Debate Competition organized by EDUDS",
+          "category": "Debates and MUNs",
+          "description": ""
+        },
+        {
+          "id": "photo-15",
+          "image": "assets/debates-and-muns/photos/achievement-03-04.webp",
+          "title": "BUGMUN 2020",
+          "category": "Debates and MUNs",
+          "description": "as Delegate of Israel"
+        },
+        {
+          "id": "photo-17",
+          "image": "assets/volunteering-activities/photos/achievement-04-01.webp",
+          "title": "Community outreach",
+          "category": "Volunteering Activities",
+          "description": "A free teaching campaign "
+        },
+        {
+          "id": "photo-19",
+          "image": "assets/volunteering-activities/photos/achievement-04-03.webp",
+          "title": "A community visit",
+          "category": "Volunteering Activities",
+          "description": ""
+        },
+        {
+          "id": "photo-21",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-01.webp",
+          "title": "71MUN Special Mention certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-23",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-03.webp",
+          "title": "Engineering contest participation",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-24",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-04.webp",
+          "title": "Debate championship certificate",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-25",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-05.webp",
+          "title": "BRAC Global Model UN participation",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-26",
+          "image": "assets/awards-and-achievements/certificates/achievement-05-06.webp",
+          "title": "Special Mention Certificate at NSUIMUN",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": "",
+          "fit": "contain"
+        },
+        {
+          "id": "photo-27",
+          "image": "assets/awards-and-achievements/photos/achievement-06-01.webp",
+          "title": "Champion Crest and Bestspeaker Medal ",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": ""
+        },
+        {
+          "id": "photo-28",
+          "image": "assets/awards-and-achievements/photos/achievement-06-02.webp",
+          "title": "Outsanding delegate Award at NSUIMUN'2019",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": ""
+        },
+        {
+          "id": "photo-30",
+          "image": "assets/awards-and-achievements/photos/achievement-06-04.webp",
+          "title": "Outstanding delegate Award at IIUCMUN",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": ""
+        },
+        {
+          "id": "photo-31",
+          "image": "assets/awards-and-achievements/photos/achievement-06-05.webp",
+          "title": "Special Mention recognition",
+          "category": "Awards and Achievements (including Certificates)",
+          "description": ""
+        }
       ]
     }
   ]

@@ -80,6 +80,22 @@ window.mergePortfolioDraft = (published, saved) => {
   }
  }
  draft.activityUpdates=structuredClone(published.activityUpdates||[]);
+ for(const update of published.draftRecoveryUpdates||[]){
+  if(!applied.has(update.key)){
+   const baseline=new Map(update.baseGallery.map(item=>[item.id,item]));
+   const recovered=new Map(update.recoveredGallery.map(item=>[item.id,item]));
+   const fields=['image','title','category','description','fit'];
+   const same=(item,old)=>fields.every(field=>(field==='image'?resolveAsset(item[field]):item[field])===(field==='image'?resolveAsset(old[field]):old[field]));
+   const defaultOrder=draft.gallery.map(item=>item.id).join('|')===update.baseGallery.map(item=>item.id).join('|');
+   draft.gallery=draft.gallery.filter(item=>{const old=baseline.get(item.id);return !old||recovered.has(item.id)||!same(item,old)});
+   for(const item of draft.gallery){const old=baseline.get(item.id),replacement=recovered.get(item.id);if(old&&replacement)for(const field of fields){const value=field==='image'?resolveAsset(item[field]):item[field],previous=field==='image'?resolveAsset(old[field]):old[field];if(value===previous){if(field in replacement)item[field]=replacement[field];else delete item[field]}}}
+   const ids=new Set(draft.gallery.map(item=>item.id));
+   draft.gallery.unshift(...update.recoveredGallery.filter(item=>!baseline.has(item.id)&&!ids.has(item.id)).map(item=>structuredClone(item)));
+   if(defaultOrder){const order=new Map(update.recoveredGallery.map((item,index)=>[item.id,index]));draft.gallery.sort((a,b)=>(order.get(a.id)??Infinity)-(order.get(b.id)??Infinity))}
+   applied.add(update.key);
+  }
+ }
+ draft.draftRecoveryUpdates=structuredClone(published.draftRecoveryUpdates||[]);
  draft.profile.portrait??=published.profile.portrait||'assets/nafisa-portrait.webp';
  draft.profile.portrait=resolveAsset(draft.profile.portrait);
  draft.appliedUpdates=[...applied];draft.version=published.version;
